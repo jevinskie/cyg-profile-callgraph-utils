@@ -1,0 +1,10 @@
+
+[tool.ruff]
+line-length = 120
+preview = true
+required-version = ">=0.14"
+show-fixes = true
+unsafe-fixes = true
+
+[tool.ruff.lint]
+extend-select = ["I", "PERF", "RUF", "FA", "UP"]
